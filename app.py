@@ -49,7 +49,7 @@ with st.form("input"):
     for i, (f, (label, maks)) in enumerate(INPUT.items()):
         nilai[f] = kolom[i % 2].number_input(
             label, min_value=0.0, max_value=maks,
-            value=round(info["rentang"][f][2], 1), step=1.0, key=f)
+            value=round(info["rentang"][f][2], 1), step=0.01, key=f)
     kirim = st.form_submit_button("Prediksi kuat tekan", type="primary")
 
 if kirim:
