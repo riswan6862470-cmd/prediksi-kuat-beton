@@ -80,3 +80,7 @@ for k, col in zip(["R2", "MAE", "RMSE"], st.columns(3)):
     col.metric(k, f"{m[k]:.3f}")
 st.write("Tingkat kepentingan fitur")
 st.bar_chart(pd.Series(info["penting"], name="kepentingan"), horizontal=True)
+
+st.write("Perbandingan model")
+st.dataframe(pd.DataFrame(info["perbandingan"]).T)
+st.caption("CV R2 dari data latih; R2, MAE, dan RMSE dari data uji.")
