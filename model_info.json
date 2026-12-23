@@ -1,0 +1,83 @@
+{
+  "algoritma": "Gradient Boosting",
+  "jumlah_data": 1005,
+  "perbandingan": {
+    "Linear Regression": {
+      "CV R2": 0.5895,
+      "R2": 0.5801,
+      "MAE": 8.896,
+      "RMSE": 11.192
+    },
+    "Random Forest": {
+      "CV R2": 0.8863,
+      "R2": 0.912,
+      "MAE": 3.47,
+      "RMSE": 5.124
+    },
+    "Gradient Boosting": {
+      "CV R2": 0.9145,
+      "R2": 0.9425,
+      "MAE": 2.696,
+      "RMSE": 4.143
+    }
+  },
+  "rentang": {
+    "semen": [
+      102.0,
+      540.0,
+      265.5
+    ],
+    "slag": [
+      0.0,
+      359.4,
+      20.0
+    ],
+    "fly_ash": [
+      0.0,
+      200.1,
+      0.0
+    ],
+    "air": [
+      121.75,
+      246.9,
+      185.7
+    ],
+    "superplasticizer": [
+      0.0,
+      32.2,
+      6.115
+    ],
+    "agregat_kasar": [
+      801.0,
+      1134.3,
+      968.0
+    ],
+    "agregat_halus": [
+      594.0,
+      992.6,
+      780.2049999999999
+    ],
+    "umur": [
+      1.0,
+      365.0,
+      28.0
+    ]
+  },
+  "penting": {
+    "semen": 0.2867,
+    "slag": 0.0762,
+    "fly_ash": 0.0197,
+    "air": 0.0915,
+    "superplasticizer": 0.0908,
+    "agregat_kasar": 0.0167,
+    "agregat_halus": 0.0477,
+    "umur": 0.3706
+  },
+  "versi": {
+    "python": "3.12.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "joblib": "1.5.2"
+  }
+}
