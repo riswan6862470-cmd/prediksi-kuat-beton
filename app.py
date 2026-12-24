@@ -34,13 +34,13 @@ except Exception as e:
 # nama kolom: (label, batas maksimum input)
 INPUT = {
     "semen": ("Semen (kg/m³)", 1000.0),
-    "slag": ("Blast furnace slag (kg/m³)", 600.0),
-    "fly_ash": ("Fly ash (kg/m³)", 400.0),
+    "slag": ("Terak tanur tinggi (kg/m³)", 600.0),
+    "fly_ash": ("Abu terbang (kg/m³)", 400.0),
     "air": ("Air (kg/m³)", 400.0),
-    "superplasticizer": ("Superplasticizer (kg/m³)", 60.0),
+    "superplasticizer": ("Zat pengencer / superplasticizer (kg/m³)", 60.0),
     "agregat_kasar": ("Agregat kasar (kg/m³)", 1500.0),
     "agregat_halus": ("Agregat halus (kg/m³)", 1500.0),
-    "umur": ("Umur (hari)", 365.0),
+    "umur": ("Umur beton (hari)", 365.0),
 }
 
 with st.form("input"):
